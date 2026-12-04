@@ -90,7 +90,6 @@ ${e?`<g class="hop"><circle cx="120" cy="270" r="64" fill="#E2483D"/><rect x="58
     ${e?`${de}${fe}<div class="snow s3"></div>`:``}
   </section>`}function De(e){let t=C.products.filter(e=>e.featured&&e.image).slice(0,4);return t.length?`
   <section class="showcase">
-    ${e?`<div class="snow s2"></div>`:``}
     <div class="wrap">
       ${e?`<div class="garland-line"></div>`:``}
       <div class="orn-grid">
@@ -111,7 +110,6 @@ ${e?`<g class="hop"><circle cx="120" cy="270" r="64" fill="#E2483D"/><rect x="58
     </div>
   </section>`}function M(){let e=document.getElementById(`cd`);if(!e)return;let t=Math.max(0,Math.floor((x().ts-Date.now())/1e3)),n=Math.floor(t/86400);t-=n*86400;let r=Math.floor(t/3600);t-=r*3600;let i=Math.floor(t/60);t-=i*60;let a=e=>String(e).padStart(2,`0`);[n,a(r),a(i),a(t)].forEach((t,n)=>{e.children[n].firstElementChild.textContent=t})}function ke(e){let t=C.products.filter(e=>e.featured);return`
   <section id="urunler" class="section dark-2 rel">
-    ${e?`<div class="snow s2"></div>`:``}
     <div class="wrap rel">
       <h2 class="h2 reveal">${e?`Ağacın altına ne koysak?`:`Rafına ne yakışır?`}</h2>
       <p class="sub">Hepsi atölyemizde katman katman basılır, özenle ${e?`hediye paketine sarılır`:`paketlenir`}.</p>
@@ -233,7 +231,6 @@ ${e?`<g class="hop"><circle cx="120" cy="270" r="64" fill="#E2483D"/><rect x="58
     </div>
   </section>`}function Re(e){return`
   <section class="final">
-    ${e?`<div class="snow"></div><div class="snow s3"></div>`:``}
     <div class="wrap narrow center rel">
       ${e?`<h2 class="h2 xl light-text">Yılbaşına yetişsin mi?</h2>
            <p class="lead center">Kişiye özel siparişlerde son gün <strong class="gold">${m(k().last_order_date||`[SON SİPARİŞ TARİHİ]`)}</strong>. Sonrasında yetiştirmek zor.</p>
